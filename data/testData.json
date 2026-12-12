@@ -1,0 +1,26 @@
+{
+  "baseUrl": "https://www.saucedemo.com",
+  "validUser": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "invalidUser": {
+    "username": "standard_user",
+    "password": "Karachi"
+  },
+  "messages": {
+    "loginError": "Epic sadface: Username and password do not match any user in this service",
+    "inventoryHeading": "Products",
+    "orderComplete": "Thank you for your order!"
+  },
+  "products": {
+    "details": "Sauce Labs Backpack",
+    "cart": ["Sauce Labs Fleece Jacket", "Sauce Labs Onesie"]
+  },
+  "shipping": {
+    "firstName": "Morris",
+    "lastName": "Dan",
+    "postalCode": "AX-8965"
+  },
+  "paymentInfo": "SauceCard #31337"
+}
